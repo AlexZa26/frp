@@ -22,5 +22,5 @@ import (
 
 func main() {
 	system.EnableCompatibilityMode()
-	system.Run("FRP Client", sub.Execute)
+	system.Run("FrpClient", sub.Execute)
 }
